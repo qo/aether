@@ -2,7 +2,7 @@
 
 > Audience: AI agent. This document indexes the *live* system only. Inactive scaffolding,
 > archive material, vendored deps, generated artefacts, and unreachable functions are
-> excluded except where their presence is structurally relevant.
+> excluded except where their presence is structurally relevant
 
 ---
 
